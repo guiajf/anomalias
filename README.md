@@ -2,7 +2,7 @@
 
 ### Introdução
 
-No [primeiro](https://www.linkedin.com/pulse/an%C3%A1lise-da-situa%C3%A7%C3%A3o-fiscal-de-entes-p%C3%BAblicos-guilherme-ferreira-zdmxf/) artigo da série, desenvolvemos um *script* para calcular indicadores úteis para análise da situação fiscal de ente público municipal. Agora, vamos investigar uma inconsistência contábil aparente, visível no gráfico da evolução do Balanço Patrimonial.
+No [primeiro](https://www.linkedin.com/pulse/an%C3%A1lise-da-situa%C3%A7%C3%A3o-fiscal-de-entes-p%C3%BAblicos-guilherme-ferreira-zdmxf/) artigo da série, desenvolvemos um *script* para calcular indicadores úteis para análise da situação fiscal de ente público municipal. Agora, vamos investigar inconsistências contábeis aparentes, visíveis no gráfico da evolução do Balanço Patrimonial.
 
 ### Carregamos as bibliotecas
 
