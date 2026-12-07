@@ -1774,7 +1774,7 @@ for ano in anos:
     ✅ 2025: Déficit estimado (R$ 191.47 mi) bate com totalizadora (R$ 191.47 mi)
 
 
-# Investigação da queda do passivo bruto (526 → 191 mi)
+### Investigação da queda do passivo bruto (526 → 191 mi)
 
 
 ```python
