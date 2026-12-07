@@ -99,14 +99,13 @@ Para um município, as contas mais relevantes para acompanhar a evolução patri
 * *Passivo Circulante* (fornecedores, obrigações trabalhistas, empréstimos de curto prazo)
 * *Passivo Não Circulante* (empréstimos de longo prazo, precatórios)
 
-Para construir o gráfico da evolução do Patrimônio Líquido (**PL**), utilizamos o método indireto. 
+Para construir o gráfico da evolução do Patrimônio Líquido (**PL**), utilizamos o método indireto.
 
-Pela equação fundamental do balanço: $PL = Ativo \, Total - Passivo \, Total$. 
+Pela equação fundamental do balanço: $PL = \text{Ativo Total} - \text{Passivo Total}$.
 
-Ou, de forma desagregada: 
+Ou, de forma desagregada:
 
-$PL = (Ativo \, Circulante + Ativo \, Não \,  Circulante) - (Passivo \, Circulante + Passivo \, Não \, Circulante)$.
-
+$PL = (\text{Ativo Circulante} + \text{Ativo Não Circulante}) - (\text{Passivo Circulante} + \text{Passivo Não Circulante})$.
 
 
 ```python
