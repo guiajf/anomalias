@@ -222,7 +222,7 @@ display(widgets.VBox([
 ```
 
 
-    VBox(children=(HTML(value='<h3>Análise do Balanço Patrimonial</h3>'), HBox(children=(VBox(children=(Combobox(v…
+![](balanco.png)
 
 
 O gráfico apresenta inconsistências no período que vai de 2021 a 2024, indicativo de que contas não plotadas afetam o resultado. A conta de  Patrimônio Líquido exibe comportamento ziguezagueante, com duas quedas bruscas: uma em 2021 e outra em 2024. Nesse intervalo, houve aumento expressivo do Passivo Não Circulante.
@@ -2525,8 +2525,7 @@ display(widgets.VBox([
 ```
 
 
-    VBox(children=(HTML(value='<h3>Análise do Balanço Patrimonial (com validação cruzada RGF)</h3>'), HBox(childre…
-
+ ![](balanco_passivo_atuarial)
 
 
 ```python
