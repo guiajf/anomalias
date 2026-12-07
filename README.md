@@ -938,13 +938,13 @@ if not emprestimos_rgf.empty:
 ```python
 # Início do texto em Markdown
 md_text = f"""
-# 📊 Relatório de Diagnóstico: Anomalias no Balanço Patrimonial (2019-2025)
+## 📊 Relatório de Diagnóstico: Anomalias no Balanço Patrimonial (2019-2025)
 **Ente:** Prefeitura Municipal de Três Corações/MG  
 **Fonte:** SICONFI (DCA - Anexo I-AB)  
 
 ---
 
-## 1. Validação da Equação Fundamental (AT = PT + PL)
+### 1. Validação da Equação Fundamental (AT = PT + PL)
 A tabela abaixo compara os valores reportados no Balanço Patrimonial com os valores calculados a partir das contas de 1º nível.
 
 | Exercício | AT Reportado (R\\$ M) | AT Calculado (R\\$ M) | PT Reportado (R\\$ M) | PT Calculado (R\\$ M) | PL Reportado (R\\$ M) | PL Calculado (R\\$ M) | Diferença PL (R\\$ M) |
@@ -959,7 +959,7 @@ for ano in balanco_df.index:
 md_text += """
 ---
 
-## 2. Desagregação do Passivo Não-Circulante (PNC)
+### 2. Desagregação do Passivo Não-Circulante (PNC)
 Identificação dos grupos responsáveis pela variação do PNC, com foco no salto observado em 2024.
 """
 
@@ -975,7 +975,7 @@ else:
 md_text += """
 ---
 
-## 3. Desagregação do Patrimônio Líquido (PL)
+### 3. Desagregação do Patrimônio Líquido (PL)
 Identificação dos componentes do PL/Situação Líquida, com foco na queda observada em 2022.
 """
 
@@ -991,7 +991,7 @@ else:
 md_text += """
 ---
 
-## 4. Hipóteses e Conclusões
+### 4. Hipóteses e Conclusões
 Com base nos dados extraídos do SICONFI, as anomalias identificadas no gráfico inicial podem ser explicadas por:
 
 1. **Inconsistência de Extração/Agregação:** A diferença entre o PL reportado e o PL calculado (AT - PT) sugere a presença de contas de compensação ou bens de terceiros que não estão sendo somados corretamente nas contas raiz de 1º nível no script de extração.
@@ -1005,13 +1005,13 @@ display(Markdown(md_text))
 
 
 
-# 📊 Relatório de Diagnóstico: Anomalias no Balanço Patrimonial (2019-2025)
+## 📊 Relatório de Diagnóstico: Anomalias no Balanço Patrimonial (2019-2025)
 **Ente:** Prefeitura Municipal de Três Corações/MG  
 **Fonte:** SICONFI (DCA - Anexo I-AB)  
 
 ---
 
-## 1. Validação da Equação Fundamental (AT = PT + PL)
+### 1. Validação da Equação Fundamental (AT = PT + PL)
 A tabela abaixo compara os valores reportados no Balanço Patrimonial com os valores calculados a partir das contas de 1º nível.
 
 | Exercício | AT Reportado (R\$ M) | AT Calculado (R\$ M) | PT Reportado (R\$ M) | PT Calculado (R\$ M) | PL Reportado (R\$ M) | PL Calculado (R\$ M) | Diferença PL (R\$ M) |
@@ -1026,7 +1026,7 @@ A tabela abaixo compara os valores reportados no Balanço Patrimonial com os val
 
 ---
 
-## 2. Desagregação do Passivo Não-Circulante (PNC)
+### 2. Desagregação do Passivo Não-Circulante (PNC)
 Identificação dos grupos responsáveis pela variação do PNC, com foco no salto observado em 2024.
 
 | Grupo PNC | P2.2.0. | P2.2.1. | P2.2.2. | P2.2.3. | P2.2.7. |
@@ -1041,7 +1041,7 @@ Identificação dos grupos responsáveis pela variação do PNC, com foco no sal
 
 ---
 
-## 3. Desagregação do Patrimônio Líquido (PL)
+### 3. Desagregação do Patrimônio Líquido (PL)
 Identificação dos componentes do PL/Situação Líquida, com foco na queda observada em 2022.
 
 | Grupo PL | P2.3.6. | P2.3.7. |
@@ -1056,7 +1056,7 @@ Identificação dos componentes do PL/Situação Líquida, com foco na queda obs
 
 ---
 
-## 4. Hipóteses e Conclusões
+### 4. Hipóteses e Conclusões
 Com base nos dados extraídos do SICONFI, as anomalias identificadas no gráfico inicial podem ser explicadas por:
 
 1. **Inconsistência de Extração/Agregação:** A diferença entre o PL reportado e o PL calculado (AT - PT) sugere a presença de contas de compensação ou bens de terceiros que não estão sendo somados corretamente nas contas raiz de 1º nível no script de extração.
@@ -2525,9 +2525,5 @@ display(widgets.VBox([
 ```
 
 
- ![](balanco_passivo_atuarial)
+ ![](balanco_passivo_atuarial.png)
 
-
-```python
-
-```
