@@ -105,7 +105,7 @@ Pela equação fundamental do balanço: $PL = Ativo \; Total - Passivo \; Total$
 
 Ou, de forma desagregada: 
 
-$PL = (Ativo \; Circulante + Ativo \; Não \; Circulante) - (Passivo \; Circulante + Passivo \; Não \; Circulante)$.
+$PL = (Ativo Circulante + Ativo Não Circulante) - (Passivo Circulante + Passivo Não Circulante)$.
 
 
 
