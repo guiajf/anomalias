@@ -466,7 +466,7 @@ else:
       ⚠ P2.2.7.0. (2.2.7.0.0.00.00 - Provisões a Longo Prazo): +R$ 188.08 milhões entre 2023 e 2024
 
 
-# Validação hierárquica totalizadora vs filhas
+### Validação hierárquica totalizadora vs filhas
 
 
 ```python
@@ -747,7 +747,7 @@ if 2023 in validacao_correta.index and 2024 in validacao_correta.index:
        de consolidação intra-OFSS do RPPS.
 
 
-# Desagregação do PL / Situação Líquida (2.3.x.x)
+### Desagregação do PL / Situação Líquida (2.3.x.x)
 
 
 ```python
@@ -932,7 +932,7 @@ if not emprestimos_rgf.empty:
     Name: valor_num, dtype: float64
 
 
-# Geração de Relatório Markdown
+### Geração de Relatório Markdown
 
 
 ```python
