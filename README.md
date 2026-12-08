@@ -2526,7 +2526,11 @@ display(widgets.VBox([
 
  ![](balanco_passivo_atuarial.png)
 
- **Ferramentas utilizadas**
+ **Ferramentas utilizadas:**
 
 *A investigação das inconsistências contábeis e a estruturação deste roteiro foram desenvolvidas com o auxílio do modelo de IA Qwen3.7-Plus, utilizada para análise de dados, geração de scripts Python e validação de lógica contábil.*
+
+⚠️ **Aviso Legal (Disclaimer):** 
+
+O código, os scripts e as análises apresentados neste artigo e no repositório GitHub têm estritamente fins educacionais e de pesquisa. Portanto, eles não substituem uma auditoria contábil oficial, a consulta aos relatórios fiscais originais do ente ou o julgamento profissional de um contador. O autor não se responsabiliza por decisões ou interpretações feitas com base nestes materiais.
 
