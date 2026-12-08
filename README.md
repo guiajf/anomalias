@@ -2526,3 +2526,7 @@ display(widgets.VBox([
 
  ![](balanco_passivo_atuarial.png)
 
+ **Ferramentas utilizadas**
+
+*A investigação das inconsistências contábeis e a estruturação deste roteiro foram desenvolvidas com o auxílio da inteligência artificial Qwen3.7-Plus, utilizada para análise de dados, geração de scripts Python e validação de lógica contábil.*
+
