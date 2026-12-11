@@ -2526,11 +2526,22 @@ display(widgets.VBox([
 
  ![](balanco_passivo_atuarial.png)
 
+ ---
+
+
  **Ferramentas utilizadas:**
 
 *A investigação das inconsistências contábeis e a estruturação deste roteiro foram desenvolvidas com o auxílio do modelo de IA Qwen3.7-Plus, utilizada para análise de dados, geração de scripts Python e validação de lógica contábil. A extração dos dados foi viabilizada pela biblioteca [siconfipy](https://pypi.org/project/siconfipy/), criada por [@aspeddro](github.com/aspeddro).*
 
+---
 
+* **Fonte**: SICONFI/Tesouro Transparente.
+* **Método de extração**: biblioteca *siconfipy*.
+* **Data extração**: dados extraídos em dezembro de 2026
+* **Ente**: Município de Três Corações/MG (Código IBGE: 3169307).
+
+
+---
 
 ⚠️ **Aviso Legal (Disclaimer):** 
 
